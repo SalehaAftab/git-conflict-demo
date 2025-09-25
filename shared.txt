@@ -1,0 +1,2 @@
+line1
+shared value: ORIGINAL
