@@ -1,2 +1,2 @@
 line1
-shared value: FEATURE_B conflicting change
+shared value: RESOLVED (combined)
