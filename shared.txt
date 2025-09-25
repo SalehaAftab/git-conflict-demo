@@ -1,2 +1,2 @@
 line1
-shared value: ORIGINAL
+shared value: FEATURE_A change
